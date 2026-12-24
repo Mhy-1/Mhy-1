@@ -2,7 +2,7 @@
 
 I am Mshary, a software engineer in Jeddah. I build web and desktop apps in Arabic and English, and I like the part of a problem where something goes wrong.
 
-Each project below takes one engineering question and turns it into an object you can pull, break and put back together in the browser. All of them speak English and Arabic, and none asks for an account.
+Each project below takes one engineering question and turns it into an object you can pull, break and put back together in the browser. Every one opens in English and Arabic, and none asks for an account.
 
 | Open it | The question | |
 | --- | --- | --- |
