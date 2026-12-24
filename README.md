@@ -1,20 +1,21 @@
-<picture>
-  <source media="(max-width: 680px)" srcset="assets/mobile.webp">
-  <img src="assets/night.webp" width="100%" alt="Mshary Ali Dajam — Software Engineer. Full Stack, AI Engineering and Automation.">
-</picture>
+<a href="https://lab.mdajam.com/en/"><picture><source media="(max-width: 680px)" srcset="assets/wall-small.webp"><img src="assets/wall.webp" width="100%" alt="Eight objects on eight fields of colour: a parcel, a patch panel, an X-ray film, a folded sheet, a form in three copies, a titanium plate, a woven cloth and a hospital wristband."></picture></a>
 
-```ts
-const mshary = {
-  apps: ["Web", "macOS"],
-  locales: ["ar", "en"],
-  asks: "Safe to retry?",
-} as const
-```
+I am Mshary, a software engineer in Jeddah. I build web and desktop apps in Arabic and English, and I like the part of a problem where something goes wrong.
 
-**[Try FlowForge](https://flowforge-demo.vercel.app/editor/flow-welcome-email)** · [Source](https://github.com/Mhy-1/flowforge-demo) · [Step order](https://github.com/Mhy-1/flowforge-demo/blob/fc43927b94a4cc400baa6e91ad5e06e55db9462b/src/lib/mock-executor.ts#L153-L194)  
-I built an Arabic workflow editor with React Flow. Try a simulated welcome email, from webhook to log entry.
+Each project below takes one engineering question and turns it into an object you can pull, break and put back together in the browser. All of them speak English and Arabic, and none asks for an account.
 
-## Engineering case studies
+| Open it | The question | |
+| --- | --- | --- |
+| **[FlowForge](https://flowforge.lab.mdajam.com)** | What happens when the carrier fails after the stock is reserved? | [Code](https://github.com/Mhy-1/flowforge-demo) |
+| **[MeshPanel](https://panel.lab.mdajam.com)** | What happens to the rest of the system when one service goes quiet? | [Code](https://github.com/Mhy-1/meshpanel-demo) |
+| **[CV X-ray](https://resume.lab.mdajam.com)** | What is left of your CV after a machine has read it? | [Code](https://github.com/Mhy-1/resume-demo) |
+| **[Fold](https://linkedin.lab.mdajam.com)** | What is left of your post before someone taps more? | [Code](https://github.com/Mhy-1/linkedin-demo) |
+| **[Triplicate](https://eform.lab.mdajam.com)** | How many times does a team write the same form? | [Code](https://github.com/Mhy-1/eform-demo) |
+| **[Plate](https://lab.mdajam.com/plate/)** | How do you show seventy-five implants without seventy-five 3D models? | [Code](https://github.com/Mhy-1/plate) |
+| **[Same Thread](https://survey.lab.mdajam.com)** | What happens to the answers you already have when you edit a live survey? | [Code](https://github.com/Mhy-1/survey-demo) |
+| **[One Band](https://ems.lab.mdajam.com)** | Three hospitals each saw a normal patient. What did they miss? | With Saleh Al-Anazi |
+
+## Private work, as case studies
 
 I built both IDTE applications solo. Each PDF walks through a private project using fictional data.
 
@@ -38,22 +39,17 @@ I’m building an Arabic-first ERP with 16 business modules. I traced a fictiona
 
 </details>
 
-## More selected work
+## Also
 
-**[Survey Demo](https://github.com/Mhy-1/survey-demo)** · [Failed-request test](https://github.com/Mhy-1/survey-demo/blob/c448f3000d5c1899e0cb0b54f1b528dfda6b9884/src/hooks/__tests__/useSurveys.test.tsx#L57-L70)  
-An Arabic survey builder with a mock API. The React hook tests cover successful responses and rejected requests.
+**[My link page](https://github.com/Mhy-1/links-mdajam)** · Links that appear and expire on time, also on a page that was left open or reopened offline.
 
-**[Links](https://github.com/Mhy-1/links-mdajam)** · [Cache logic](https://github.com/Mhy-1/links-mdajam/blob/d02c2b1c68c643d8d0662c9505466720c886b2a1/src/hooks/useLinksData.js#L5-L16)  
-My React hook checks visibility dates before showing cached links, so a link that expired between visits stays hidden.
-
-**Fuel Well** · Team capstone  
-Our team made Arabic nutrition labels searchable with Google Vision OCR. I worked on the React interface and helped prepare the dataset.
+**Fuel Well** · Team capstone. Our team made Arabic nutrition labels searchable with Google Vision OCR. I worked on the React interface and helped prepare the dataset.
 
 ## Technologies I use
 
-**Full stack** · `TypeScript` `React` `Next.js` `NestJS`  
+**Full stack** · `TypeScript` `React` `Next.js` `NestJS` `Three.js`  
 **AI and automation** · `Python` `FastAPI` `sqlite-vec` `React Flow`  
 **Desktop** · `Rust` `Tauri`  
 **Data** · `PostgreSQL` `SQLite` `Prisma`
 
-[Portfolio](https://mdajam.com/en/#work) · [Public repositories](https://github.com/Mhy-1?tab=repositories&type=public)
+[mdajam.com](https://mdajam.com/en/) · [All eight projects](https://lab.mdajam.com/en/) · [Links](https://links.mdajam.com/)
